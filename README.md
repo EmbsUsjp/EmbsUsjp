@@ -25,19 +25,6 @@ Our key objectives include:
 - 🤝 **Collaboration:** Building a community where students can exchange ideas and work together on interdisciplinary projects.
 - 📚 **Knowledge Sharing:** Providing resources, open-source projects, and learning opportunities for aspiring biomedical engineers.
 
-## 🚀 Projects and Initiatives
-
-Explore our repositories to discover projects and contributions covering areas such as:
-
-- Biomedical Signal and Image Processing
-- Artificial Intelligence and Machine Learning in Healthcare
-- Medical Instrumentation and Devices
-- Healthcare Applications and Software Development
-- Internet of Medical Things (IoMT)
-- Robotics and Assistive Technologies
-- Bioinformatics and Computational Biology
-- Health Informatics and Digital Healthcare
-
 ## 🤝 Contributing
 
 We warmly welcome contributions from IEEE EMBS USJ members, undergraduate students, researchers, and the broader developer community.
@@ -64,25 +51,13 @@ Whether you are sharing a new project, improving existing work, reporting issues
 
 Please ensure that your contributions follow the respective repository guidelines and maintain good coding practices.
 
-## 🌱 Get Involved
-
-Be part of a community that brings together engineering, medicine, and innovation!
-
-- ⭐ Explore and star interesting repositories.
-- 💡 Share your ideas and innovative projects.
-- 🛠️ Collaborate with fellow members.
-- 🐛 Report issues and suggest improvements.
-- 🔬 Participate in research and development initiatives.
-
-We encourage everyone to learn, experiment, collaborate, and contribute towards building impactful healthcare technologies.
-
 ## 🌐 Connect With Us
 
 Stay connected with IEEE EMBS – University of Sri Jayewardenepura through our official platforms:
 
-- **GitHub:** [IEEE EMBS USJ](https://github.com/)
 - **IEEE:** [IEEE.org](https://www.ieee.org/)
 - **IEEE EMBS:** [embs.org](https://www.embs.org/)
+- **IEEE EMBS Usjp:** [linktr.ee/ieee.embs.usj](https://linktr.ee/ieee.embs.usj)
 - **University of Sri Jayewardenepura:** [sjp.ac.lk](https://www.sjp.ac.lk/)
 
 ---
